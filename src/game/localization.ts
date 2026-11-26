@@ -55,8 +55,8 @@ export interface LocalizationBundle {
 
 export const LOCALIZATION: Record<SupportedLanguage, LocalizationBundle> = {
   en: {
-    gameTitle: 'EMBERFALL',
-    codename: 'Project Fire Fire · Milestone 1 + Local Auth Server',
+    gameTitle: 'FireFire',
+    codename: 'Project FireFire · Milestone 1 + Local Auth Server',
     playSolo: 'Play Solo',
     tutorialRange: 'Tutorial & Range',
     playDuo: 'Duo (Bot Ally)',
@@ -107,8 +107,8 @@ export const LOCALIZATION: Record<SupportedLanguage, LocalizationBundle> = {
     blockPlayer: 'Block',
   },
   es: {
-    gameTitle: 'EMBERFALL',
-    codename: 'Proyecto Fire Fire · Prototipo Sin Conexión + Servidor Local',
+    gameTitle: 'FireFire',
+    codename: 'Proyecto FireFire · Prototipo Sin Conexión + Servidor Local',
     playSolo: 'Jugar Solo',
     tutorialRange: 'Tutorial y Campo',
     playDuo: 'Dúo (Aliado Bot)',
@@ -159,8 +159,8 @@ export const LOCALIZATION: Record<SupportedLanguage, LocalizationBundle> = {
     blockPlayer: 'Bloquear',
   },
   hi: {
-    gameTitle: 'EMBERFALL',
-    codename: 'प्रोजेक्ट Fire Fire · ऑफ़लाइन प्रोटोटाइप + लोकल सर्वर',
+    gameTitle: 'FireFire',
+    codename: 'प्रोजेक्ट FireFire · ऑफ़लाइन प्रोटोटाइप + लोकल सर्वर',
     playSolo: 'सोलो खेलें',
     tutorialRange: 'ट्यूटोरियल और अभ्यास',
     playDuo: 'डुओ (बॉट साथी)',

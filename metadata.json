@@ -1,6 +1,6 @@
 {
-  "name": "Emberfall — Tactical Battle Royale (Fire Fire)",
-  "description": "Original 3D third-person battle royale prototype for Android and Web (Project Codename: Fire Fire) featuring offline bot matches, tutorial range, customizable touch controls, and an authoritative local multiplayer dev server.",
+  "name": "FireFire",
+  "description": "Original 3D third-person battle royale prototype for Android and Web featuring offline bot matches, tutorial range, customizable touch controls, and an authoritative local multiplayer dev server.",
   "requestFramePermissions": [],
   "majorCapabilities": []
 }

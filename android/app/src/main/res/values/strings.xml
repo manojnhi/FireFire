@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Emberfall</string>
+    <string name="low_storage_warning">Low device storage detected. Free at least 150 MB for smooth caching.</string>
+    <string name="mic_permission_rationale">Microphone access is optional and only used when Voice Chat is turned on.</string>
+</resources>
